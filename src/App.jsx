@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import {
   ShieldCheck,
   ShieldAlert,
@@ -921,6 +922,7 @@ export default function App() {
       <footer className="border-t border-slate-900 py-6 text-center text-xs text-slate-500 px-4">
         VerifAI v2.0 — Sistem Forensik Konten AI & Verifikasi Fakta Real-Time
       </footer>
+      <Analytics />
     </div>
   );
 }
